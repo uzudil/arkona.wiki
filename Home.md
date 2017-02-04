@@ -12,6 +12,8 @@ Arkona uses [Phaser](http://phaser.io/), [ES6 javascript](http://es6-features.or
 - objects and inventory
 - npc follower movement
 - npc combat
+- dungeons
+- conversation checker (webpack plugin that ensures every Convo has answers and validates refs)
 - save/load game (see: arkona.gameState)
 - i18n (ie. make text ready for translation)
 - use nw.js to make standalone app (see: http://bravebunny.co/blog/phaser-game-on-steam-1-greenlight)
