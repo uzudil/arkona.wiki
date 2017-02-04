@@ -7,7 +7,7 @@ If you're looking to help out, here's a list of available tasks for you to work 
 ### Coding
 
 Arkona uses [Phaser](http://phaser.io/), [ES6 javascript](http://es6-features.org/) and [webpack](https://webpack.github.io/docs/). 
-- monster movement (ie. Config.MOVE_ATTACK)
+- monster movement (ie. Config.MOVE_ATTACK, probably A* or similar)
 - combat (realtime?, idk)
 - objects and inventory
 - npc follower movement
