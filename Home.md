@@ -13,6 +13,7 @@ Arkona uses [Phaser](http://phaser.io/), [ES6 javascript](http://es6-features.or
 - npc follower movement
 - npc combat
 - dungeons
+- rendering optimizations (moar fps! hide offscreen/occluded objects, etc.)
 - conversation checker (webpack plugin that ensures every Convo has answers and validates refs)
 - save/load game (see: arkona.gameState)
 - i18n (ie. make text ready for translation)
